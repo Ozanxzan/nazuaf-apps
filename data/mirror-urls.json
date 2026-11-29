@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:17:50.940Z",
+  "generated_at": "2026-11-29T08:10:09.475Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -207,7 +207,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 91.13,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     "morphe-geocaching": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/geocaching-universal-morphe-patches-v10.20.0.apk",
@@ -423,7 +423,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 111.51,
-      "updated": "2026-11-27"
+      "updated": "2026-11-29"
     },
     "morphe-mimo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/mimo-universal-morphe-patches-v9.30.apk",
@@ -531,7 +531,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 16.26,
-      "updated": "2026-11-27"
+      "updated": "2026-11-29"
     },
     "morphe-pinterest": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/pinterest-universal-morphe-patches-v14.14.0.apk",
@@ -624,13 +624,13 @@
       "updated": "2026-11-27"
     },
     "morphe-reddit": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/reddit-universal-morphe-r060b48c7dc804a47-v2026.48.0.apk",
-      "source": "rpeters1430",
-      "version": "2026.48.0",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/reddit-universal-morphe-v2026.40.0.apk",
+      "source": "Purple-Drain",
+      "version": "2026.40.0",
       "arch": "universal",
-      "exact": false,
-      "size_mb": 96.51,
-      "updated": "2026-11-28"
+      "exact": true,
+      "size_mb": 95.51,
+      "updated": "2026-11-29"
     },
     "morphe-smart-launcher": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/smart_launcher-universal-morphe-patches-v6.6.build.020.apk",
@@ -891,7 +891,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 144.45,
-      "updated": "2026-11-27"
+      "updated": "2026-11-29"
     },
     "morphe-youtube-music": {
       "url": "https://github.com/Macka323/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-v9.20.53.apk",
