@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:29:22.422Z",
+  "generated_at": "2026-12-02T06:22:02.313Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -206,8 +206,8 @@
       "version": "18.5.4.993608717-release-arm64-v8a",
       "arch": "universal",
       "exact": true,
-      "size_mb": 91.13,
-      "updated": "2026-12-01"
+      "size_mb": 91.32,
+      "updated": "2026-12-02"
     },
     "morphe-geocaching": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/geocaching-universal-morphe-patches-v10.20.0.apk",
@@ -291,13 +291,13 @@
       "updated": "2026-11-27"
     },
     "morphe-kakaotalk": {
-      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kakaotalk-universal-revanced-patches-v26.10.1.apk",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kakaotalk-universal-revanced-patches-v26.10.2.apk",
       "source": "Purple-Drain",
-      "version": "26.10.1",
+      "version": "26.10.2",
       "arch": "universal",
-      "exact": true,
+      "exact": false,
       "size_mb": 185.55,
-      "updated": "2026-12-01"
+      "updated": "2026-12-02"
     },
     "morphe-kicker": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kicker-universal-revanced-patches-v7.9.9.apk",
@@ -315,7 +315,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 118.1,
-      "updated": "2026-11-27"
+      "updated": "2026-12-02"
     },
     "morphe-letterboxd": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/letterboxd-universal-morphe-patches-v3.2.10.apk",
@@ -423,7 +423,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 111.98,
-      "updated": "2026-11-30"
+      "updated": "2026-12-02"
     },
     "morphe-mimo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/mimo-universal-morphe-patches-v9.30.apk",
@@ -588,13 +588,13 @@
       "updated": "2026-12-01"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-rdcfbc641a0a4a3c7-v7.12.1.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-rb019caaa8800916a-v7.12.1.apk",
       "source": "rpeters1430",
       "version": "7.12.1",
       "arch": "universal",
       "exact": false,
-      "size_mb": 103.46,
-      "updated": "2026-12-01"
+      "size_mb": 103.51,
+      "updated": "2026-12-02"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.21.9.0.apk",
@@ -836,8 +836,8 @@
       "version": "4.3.2360",
       "arch": "universal",
       "exact": true,
-      "size_mb": 32.34,
-      "updated": "2026-11-27"
+      "size_mb": 57.95,
+      "updated": "2026-12-02"
     },
     "morphe-windy": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/windy-universal-morphe-patches-v51.0.1.apk",
