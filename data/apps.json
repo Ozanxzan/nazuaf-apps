@@ -14,10 +14,10 @@
       "description": "Aiocal (All-in-One Calculator) APK from the community AutoBuilds pipeline, built with hoo-dles' morphe-patches. One universal APK, no root.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe Aiocal?</h2><p>Aiocal is the app that goes by All-in-One Calculator on Android. Besides a normal calculator it has a long list of specialised calculators and unit converters sorted into categories, so algebra and unit conversion live in one app instead of five.</p><p>The APK here comes from the community AutoBuilds pipeline, which ran it through hoo-dles' morphe-patches. That's a third-party bundle, not the official Morphe patches, and there's a catch: its public patch list has nothing for Aiocal right now. We can't tell you what, if anything, was changed. Assume you're getting more or less the stock app with a new signature, and don't expect paid features to be switched on.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">What to Expect</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-calculator text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Calculators and converters</h3><p class=\"small text-body-secondary mb-0\">The full app is there: the basic calculator plus the categorised tools and unit converters.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-question-circle text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">No Aiocal-specific patch</h3><p class=\"small text-body-secondary mb-0\">hoo-dles' bundle has no patch for this app's package, so there's no ad removal or Pro unlock we can point to.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-file-earmark-zip text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">One APK for every phone</h3><p class=\"small text-body-secondary mb-0\">Only a Universal build is published. It carries native libraries for both 64-bit and 32-bit ARM, so there's nothing to choose.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-arrow-repeat text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Updates come from here</h3><p class=\"small text-body-secondary mb-0\">Google Play won't update a re-signed APK. The download box on this page always points to the newest build.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Installing Aiocal</h2><ol><li>Grab the Universal APK from the download box. It's the only file, so there's no architecture to pick.</li><li>Already have All-in-One Calculator from Google Play? Uninstall it first. This build is signed with a different key and Android won't put it on top of the Play Store copy.</li><li>Open the downloaded file. If Android asks, let your browser or file manager install unknown apps, then tap <strong>Install</strong>.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">Questions About Morphe Aiocal</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is the Aiocal APK safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It was built by the community AutoBuilds pipeline from hoo-dles' open-source morphe-patches bundle. Neither the Aiocal developer, the Morphe team nor this site made it. Any modified APK carries some risk, so only install it if you're comfortable with that source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>What exactly does the patch change?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>We can't say. The bundle's published patch list has no entry for Aiocal, so the build may be little more than the original app with a new signature. If you need a paid feature, don't count on this APK having it.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Can I keep the Play Store version installed too?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>No. Both use the same package name, and the bundle's rename patch is optional and off by default, so only one of them can be on your phone.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead3><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody3 aria-expanded=false aria-controls=faqBody3>Does it need root?</button></h3><div id=faqBody3 class=\"accordion-collapse collapse\" aria-labelledby=faqHead3 data-bs-parent=#faqAccordion><div class=accordion-body>No, it installs like any other APK.</div></div></div></div>",
       "icon": "/icons/morphe-aiocal.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-aiocal/",
-      "scraped_at": "2026-12-02T06:19:05.600Z",
+      "scraped_at": "2026-12-03T10:50:06.290Z",
       "icon_src": "/img/apps/aiocal.webp"
     },
     {
@@ -37,7 +37,7 @@
       "download_url": "https://dl.morpheapk.com/apps/alarmo-universal-paresh-v1.3.8.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-alarmo/",
-      "scraped_at": "2026-12-02T06:19:07.488Z",
+      "scraped_at": "2026-12-03T10:50:07.741Z",
       "icon_src": "/img/apps/alarmo.webp"
     },
     {
@@ -57,7 +57,7 @@
       "download_url": "https://dl.morpheapk.com/apps/avocards-universal-morphe-patches-v3.0.18.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-avocards/",
-      "scraped_at": "2026-12-02T06:19:08.916Z",
+      "scraped_at": "2026-12-03T10:50:09.585Z",
       "icon_src": "/img/apps/avocards.webp"
     },
     {
@@ -77,7 +77,7 @@
       "download_url": "https://dl.morpheapk.com/apps/bussu-universal-morphe-patches-v32.41.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-bussu/",
-      "scraped_at": "2026-12-02T06:19:10.628Z",
+      "scraped_at": "2026-12-03T10:50:11.485Z",
       "icon_src": "/img/apps/bussu.webp"
     },
     {
@@ -97,7 +97,7 @@
       "download_url": "https://dl.morpheapk.com/apps/cake-universal-morphe-patches-v6.4.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-cake/",
-      "scraped_at": "2026-12-02T06:19:12.231Z",
+      "scraped_at": "2026-12-03T10:50:13.357Z",
       "icon_src": "/img/apps/cake.webp"
     },
     {
@@ -117,7 +117,7 @@
       "download_url": "https://dl.morpheapk.com/apps/calistree-universal-logm1lo-patches-v5.10.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-calistree/",
-      "scraped_at": "2026-12-02T06:19:14.313Z",
+      "scraped_at": "2026-12-03T10:50:15.224Z",
       "icon_src": "/img/apps/calistree.webp"
     },
     {
@@ -137,7 +137,7 @@
       "download_url": "https://dl.morpheapk.com/apps/camscanner-universal-morphe-patches-v7.27.0.2609220000.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-camscanner/",
-      "scraped_at": "2026-12-02T06:19:16.329Z",
+      "scraped_at": "2026-12-03T10:50:16.637Z",
       "icon_src": "/img/apps/camscanner.webp"
     },
     {
@@ -157,7 +157,7 @@
       "download_url": "https://dl.morpheapk.com/apps/chargeprice-universal-morphe-patches-v4.4.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-chargeprice/",
-      "scraped_at": "2026-12-02T06:19:17.742Z",
+      "scraped_at": "2026-12-03T10:50:18.101Z",
       "icon_src": "/img/apps/chargeprice.webp"
     },
     {
@@ -177,7 +177,7 @@
       "download_url": "https://dl.morpheapk.com/apps/crex-universal-paresh-v26.04.05.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-crex/",
-      "scraped_at": "2026-12-02T06:19:19.102Z",
+      "scraped_at": "2026-12-03T10:50:19.484Z",
       "icon_src": "/img/apps/crex.webp"
     },
     {
@@ -197,7 +197,7 @@
       "download_url": "https://dl.morpheapk.com/apps/crunchyroll-universal-morphe-patches-v3.125.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-crunchyroll/",
-      "scraped_at": "2026-12-02T06:19:20.647Z",
+      "scraped_at": "2026-12-03T10:50:20.999Z",
       "icon_src": "/img/apps/crunchyroll.webp"
     },
     {
@@ -217,7 +217,7 @@
       "download_url": "https://dl.morpheapk.com/apps/dialer-universal-revanced-patches-v206.0.857916353-downloadable.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-dialer/",
-      "scraped_at": "2026-12-02T06:19:22.141Z",
+      "scraped_at": "2026-12-03T10:50:23.134Z",
       "icon_src": "/img/apps/dialer.webp"
     },
     {
@@ -237,7 +237,7 @@
       "download_url": "https://dl.morpheapk.com/apps/disney-plus-universal-morphe-patches-v26.21.0rc3-2026.11.17.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-disney-plus/",
-      "scraped_at": "2026-12-02T06:19:24.232Z",
+      "scraped_at": "2026-12-03T10:50:25.251Z",
       "icon_src": "/img/apps/disney-plus.webp"
     },
     {
@@ -257,7 +257,7 @@
       "download_url": "https://dl.morpheapk.com/apps/documentscanner-universal-paresh-v6.8.18.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-documentscanner/",
-      "scraped_at": "2026-12-02T06:19:25.627Z",
+      "scraped_at": "2026-12-03T10:50:26.632Z",
       "icon_src": "/img/apps/documentscanner.webp"
     },
     {
@@ -277,7 +277,7 @@
       "download_url": "https://dl.morpheapk.com/apps/duolingo-universal-morphe-patches-v6.106.7.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-duolingo/",
-      "scraped_at": "2026-12-02T06:19:27.719Z",
+      "scraped_at": "2026-12-03T10:50:28.838Z",
       "icon_src": "/img/apps/duolingo.webp"
     },
     {
@@ -294,10 +294,10 @@
       "description": "Earphone Alarm APK built with ReVanced CLI and Tosox's community patches. An alarm that rings only in your earphones. Patch list unverified.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe Earphone?</h2><p>Earphone Alarm, from the developer UT-App, does one thing: it plays your alarm through your earphones instead of the phone speaker. That's handy on a night bus, in a shared room or anywhere you don't want to wake the person next to you.</p><p>According to the AutoBuilds configuration history and the asset name, this APK was built with ReVanced CLI and Tosox's revanced-patches bundle. That's a community bundle, not Morphe's. The Tosox repository is no longer public, so we can't check which patches it applied to Earphone Alarm. Bundles like that usually go after ads and paid features, but treat that as a guess rather than a promise. With the source gone, new versions may also be slow to show up here.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">Good to know about this build</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-earbuds text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Alarm through earphones</h3><p class=\"small text-body-secondary mb-0\">The core feature is the app's own: the alarm sound goes to your wired or Bluetooth earphones.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-tools text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">ReVanced CLI build</h3><p class=\"small text-body-secondary mb-0\">It was patched with ReVanced CLI and a ReVanced-format bundle, not with Morphe.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-patch-question text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Patch list can't be checked</h3><p class=\"small text-body-secondary mb-0\">Tosox's repository has been taken offline, so the exact changes can't be confirmed.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-info-circle text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Unofficial</h3><p class=\"small text-body-secondary mb-0\">Built by the community AutoBuilds pipeline. UT-App and the Morphe team aren't involved.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Install steps</h2><ol><li>If the Play Store version of Earphone Alarm is installed, uninstall it. It's signed differently, so Android blocks the patched APK otherwise. Note your alarm times first, as they'll be gone.</li><li>Download the Universal APK from the box above.</li><li>Allow your browser or file manager to install apps, then install the file.</li><li>Open the app, set an alarm and test it once with your earphones plugged in or connected.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">Earphone Alarm FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is this Earphone Alarm APK safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's an unofficial build. The community AutoBuilds pipeline patched the original APK with ReVanced CLI and Tosox's revanced-patches bundle, which is no longer publicly available to inspect, and re-signed it. UT-App and the Morphe team didn't make it. Modified APKs carry risk, so install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>What exactly did the patches change?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>We can't say for sure. Tosox's repository is gone, so its patch list can't be checked. Assume the app works like the store version unless you notice a difference.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Does the alarm still ring if my earphones disconnect?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>That depends on the app's own settings, not on the patches. Check its options and do a test run before you rely on it.</div></div></div></div>",
       "icon": "/icons/morphe-earphone.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-earphone/",
-      "scraped_at": "2026-12-02T06:19:29.363Z",
+      "scraped_at": "2026-12-03T10:50:30.143Z",
       "icon_src": "/img/apps/earphone.webp"
     },
     {
@@ -317,7 +317,7 @@
       "download_url": "https://dl.morpheapk.com/apps/eggbun-universal-morphe-patches-v4.12.19.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-eggbun/",
-      "scraped_at": "2026-12-02T06:19:30.807Z",
+      "scraped_at": "2026-12-03T10:50:32.213Z",
       "icon_src": "/img/apps/eggbun.webp"
     },
     {
@@ -337,7 +337,7 @@
       "download_url": "https://dl.morpheapk.com/apps/eyecon-universal-paresh-v4.2026.04.05.1300.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-eyecon/",
-      "scraped_at": "2026-12-02T06:19:32.597Z",
+      "scraped_at": "2026-12-03T10:50:33.533Z",
       "icon_src": "/img/apps/eyecon.webp"
     },
     {
@@ -357,7 +357,7 @@
       "download_url": "https://dl.morpheapk.com/apps/fing-universal-paresh-v12.12.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-fing/",
-      "scraped_at": "2026-12-02T06:19:34.004Z",
+      "scraped_at": "2026-12-03T10:50:35.603Z",
       "icon_src": "/img/apps/fing.webp"
     },
     {
@@ -374,10 +374,10 @@
       "description": "Flatastic APK for shared flats, built with ReVanced CLI and Tosox's community patch bundle. Chores, shopping lists, shared costs. No root.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe Flatastic?</h2><p>Flatastic is a household organiser from Flatastic GmbH. Flatmates, couples or families share a cleaning rota, a shopping list and a pot of shared expenses, and the app reminds whoever's turn it is to take out the bins.</p><p>The build on this page comes from the community AutoBuilds pipeline, which, going by its config history and the file name, used ReVanced CLI with Tosox's revanced-patches bundle. It isn't a Morphe patch set. Tosox has since taken the repository down, so the patches applied to Flatastic can't be looked up anymore. Community bundles for apps like this usually target ads or Premium checks, but we can't confirm it here. Since the patch source is gone, this APK may not get new versions quickly.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">About this Flatastic build</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-list-check text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Shared chores and lists</h3><p class=\"small text-body-secondary mb-0\">The rota, shopping list and expense tracking are Flatastic's own features and work through your Flatastic account.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-tools text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Patched with ReVanced CLI</h3><p class=\"small text-body-secondary mb-0\">It was built with ReVanced tools and a third-party bundle, not with Morphe.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-patch-question text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Unverified patch list</h3><p class=\"small text-body-secondary mb-0\">Tosox's repository isn't online anymore, so we can't tell you which patches were applied.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-cloud-slash text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Server features stay server-side</h3><p class=\"small text-body-secondary mb-0\">Anything Flatastic checks on its servers for Premium will still ask for a subscription.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Installing Flatastic</h2><ol><li>Uninstall Flatastic from Google Play if it's installed. The signatures don't match, so Android won't replace one with the other. Your flat's data is tied to your account, not the phone.</li><li>Download the Universal APK above.</li><li>Allow unknown app installs for your browser when asked and install the file.</li><li>Log in and your flat, chores and lists will load.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">Flatastic FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is the patched Flatastic safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's unofficial. The community AutoBuilds pipeline patched the original Flatastic APK with ReVanced CLI and Tosox's revanced-patches bundle and re-signed it. That bundle can no longer be inspected. Flatastic GmbH and the Morphe team didn't make this build. Modified APKs carry risk, so install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>Will my flatmates see my changes?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>Yes. Flatastic syncs through its own servers, so chores you tick off and items you add show up for everyone in the flat, whatever app version they use.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Does it unlock Flatastic Premium?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>We can't confirm that. The patch bundle isn't public anymore, and anything Flatastic checks on its servers would need a real subscription anyway.</div></div></div></div>",
       "icon": "/icons/morphe-flatastic.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-flatastic/",
-      "scraped_at": "2026-12-02T06:19:35.733Z",
+      "scraped_at": "2026-12-03T10:50:37.560Z",
       "icon_src": "/img/apps/flatastic.webp"
     },
     {
@@ -397,7 +397,7 @@
       "download_url": "https://dl.morpheapk.com/apps/fotmob-universal-morphe-patches-v242.18410.20261117.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-fotmob/",
-      "scraped_at": "2026-12-02T06:19:37.235Z",
+      "scraped_at": "2026-12-03T10:50:39.506Z",
       "icon_src": "/img/apps/fotmob.webp"
     },
     {
@@ -417,7 +417,7 @@
       "download_url": "https://dl.morpheapk.com/apps/fxfile-universal-morphe-patches-v9.1.0.8.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-fxfile/",
-      "scraped_at": "2026-12-02T06:19:39.168Z",
+      "scraped_at": "2026-12-03T10:50:41.701Z",
       "icon_src": "/img/apps/fxfile.webp"
     },
     {
@@ -437,7 +437,7 @@
       "download_url": "https://dl.morpheapk.com/apps/gamehub-universal-liaralabs-v6.3.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-gamehub/",
-      "scraped_at": "2026-12-02T06:19:41.356Z",
+      "scraped_at": "2026-12-03T10:50:43.132Z",
       "icon_src": "/img/apps/gamehub.webp"
     },
     {
@@ -457,7 +457,7 @@
       "download_url": "https://dl.morpheapk.com/apps/gboard-universal-morphe-patches-v18.5.4.993608717-release-arm64-v8a.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-gboard/",
-      "scraped_at": "2026-12-02T06:19:43.412Z",
+      "scraped_at": "2026-12-03T10:50:45.080Z",
       "icon_src": "/img/apps/gboard.webp"
     },
     {
@@ -477,7 +477,7 @@
       "download_url": "https://dl.morpheapk.com/apps/geocaching-universal-morphe-patches-v10.21.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-geocaching/",
-      "scraped_at": "2026-12-02T06:19:45.234Z",
+      "scraped_at": "2026-12-03T10:50:46.785Z",
       "icon_src": "/img/apps/geocaching.webp"
     },
     {
@@ -497,7 +497,7 @@
       "download_url": "https://dl.morpheapk.com/apps/google-news-universal-morphe-patches-v5.163.0.947799485.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-google-news/",
-      "scraped_at": "2026-12-02T06:19:47.071Z",
+      "scraped_at": "2026-12-03T10:50:49.305Z",
       "icon_src": "/img/apps/google-news.webp"
     },
     {
@@ -517,7 +517,7 @@
       "download_url": "https://dl.morpheapk.com/apps/google-photos-universal-morphe-google-photos-v7.99.0.1007655401.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-google-photos/",
-      "scraped_at": "2026-12-02T06:19:48.925Z",
+      "scraped_at": "2026-12-03T10:50:51.159Z",
       "icon_src": "/img/apps/google-photos-morphe.webp"
     },
     {
@@ -537,7 +537,7 @@
       "download_url": "https://dl.morpheapk.com/apps/hellochinese-universal-morphe-patches-v7.11.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-hellochinese/",
-      "scraped_at": "2026-12-02T06:19:50.390Z",
+      "scraped_at": "2026-12-03T10:50:52.668Z",
       "icon_src": "/img/apps/hellochinese.webp"
     },
     {
@@ -557,7 +557,7 @@
       "download_url": "https://dl.morpheapk.com/apps/hevy-universal-morphe-patches-v3.2.8.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-hevy/",
-      "scraped_at": "2026-12-02T06:19:52.230Z",
+      "scraped_at": "2026-12-03T10:50:54.507Z",
       "icon_src": "/img/apps/hevy.webp"
     },
     {
@@ -574,10 +574,10 @@
       "description": "ibisPaint X APK with hoo-dles' Enable Prime membership patch for features behind the subscription paywall. Needs an ARM64 phone. Morphe CLI build.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe ibisPaint?</h2><p>ibisPaint X, from the Japanese company ibis, is a drawing and painting app that a lot of digital and manga artists use on their phones. It has layers, a big brush library, rulers, screentones for manga and speed-paint recording. The free version shows ads, and a Prime membership unlocks a set of extra tools and materials.</p><p>The APK on this page was built by the community AutoBuilds pipeline with Morphe CLI and <a href=https://github.com/hoo-dles/morphe-patches target=_blank rel=noopener>hoo-dles/morphe-patches</a>, a third-party bundle and not the official Morphe patches. The bundle has one ibisPaint patch, <em>Enable Prime membership</em>, on by default. Its description says it enables features locked behind the subscription paywall, and that it only works on arm64-v8a devices. The AutoBuilds maintainers later marked this patch as failing and stopped rebuilding ibisPaint, so this APK may fall behind the Play Store version.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">About the Prime patch</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-brush text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Prime features in the app</h3><p class=\"small text-body-secondary mb-0\"><em>Enable Prime membership</em> turns on the parts of ibisPaint that the app itself locks behind Prime.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-cpu text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">ARM64 only</h3><p class=\"small text-body-secondary mb-0\">The patch notes say it needs an arm64-v8a device. Most phones from the last several years qualify, but older 32-bit ones won't work.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-cloud-slash text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Online features still check</h3><p class=\"small text-body-secondary mb-0\">Anything ibis serves from its servers for members may still ask for a real subscription.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-palette text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Same drawing app</h3><p class=\"small text-body-secondary mb-0\">Canvases, brushes and layers are ibisPaint's own. Nothing about the drawing engine is changed.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Installing ibisPaint X</h2><ol><li>Save your artwork first. Export or back up anything you care about, because the Play Store ibisPaint has to be uninstalled before this APK will install, and that deletes the app's local gallery.</li><li>Download the Universal APK from the box above. Make sure your phone is 64-bit ARM; the Prime patch won't work otherwise.</li><li>Allow your browser to install unknown apps and install the file.</li><li>Open ibisPaint and import your backed-up work.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">ibisPaint X FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is this ibisPaint APK safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's an unofficial build. The community AutoBuilds pipeline patched the original ibisPaint X APK with Morphe CLI and hoo-dles' open-source morphe-patches bundle and re-signed it. ibis and the Morphe team didn't make it. Modified APKs carry risk, so install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>Will I lose my drawings when I switch?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>You can. Uninstalling the Play Store version removes its local gallery, so back up or export your artwork before you install this build.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Does it work on every phone?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>No. The patch description says it requires an arm64-v8a device. On older 32-bit phones the Prime features won't be enabled.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead3><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody3 aria-expanded=false aria-controls=faqBody3>Why is it older than the Play Store version?</button></h3><div id=faqBody3 class=\"accordion-collapse collapse\" aria-labelledby=faqHead3 data-bs-parent=#faqAccordion><div class=accordion-body>The AutoBuilds pipeline flagged the Prime patch as failing and took ibisPaint off its build list, so this APK isn't being refreshed at the moment.</div></div></div></div>",
       "icon": "/icons/morphe-ibs-paint.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-ibs-paint/",
-      "scraped_at": "2026-12-02T06:19:53.954Z",
+      "scraped_at": "2026-12-03T10:50:56.601Z",
       "icon_src": "/img/apps/ibs_paint.webp"
     },
     {
@@ -597,7 +597,7 @@
       "download_url": "https://dl.morpheapk.com/apps/icon-pack-studio-universal-devanced-v2.2build016.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-icon-pack-studio/",
-      "scraped_at": "2026-12-02T06:19:55.202Z",
+      "scraped_at": "2026-12-03T10:50:57.941Z",
       "icon_src": "/img/apps/icon-pack-studio.webp"
     },
     {
@@ -617,7 +617,7 @@
       "download_url": "https://dl.morpheapk.com/apps/icon-packer-armeabi-v7a-morphe-patches-v1.21.0-release.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-icon-packer/",
-      "scraped_at": "2026-12-02T06:19:57.222Z",
+      "scraped_at": "2026-12-03T10:51:00.136Z",
       "icon_src": "/img/apps/icon-packer.webp"
     },
     {
@@ -637,7 +637,7 @@
       "download_url": "https://dl.morpheapk.com/apps/instagram-arm64-v8a-piko-patches-v452.1.0.53.64.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-instagram/",
-      "scraped_at": "2026-12-02T06:19:58.671Z",
+      "scraped_at": "2026-12-03T10:51:01.994Z",
       "icon_src": "/img/apps/instagram.webp"
     },
     {
@@ -657,7 +657,7 @@
       "download_url": "https://dl.morpheapk.com/apps/kakaotalk-universal-revanced-patches-v26.10.1.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-kakaotalk/",
-      "scraped_at": "2026-12-02T06:19:59.990Z",
+      "scraped_at": "2026-12-03T10:51:03.353Z",
       "icon_src": "/img/apps/kakaotalk.webp"
     },
     {
@@ -677,7 +677,7 @@
       "download_url": "https://dl.morpheapk.com/apps/kicker-universal-morphe-patches-v7.15.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-kicker/",
-      "scraped_at": "2026-12-02T06:20:01.230Z",
+      "scraped_at": "2026-12-03T10:51:04.828Z",
       "icon_src": "/img/apps/kicker.webp"
     },
     {
@@ -697,7 +697,7 @@
       "download_url": "https://dl.morpheapk.com/apps/komoot-universal-morphe-patches-v2026.37.5.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-komoot/",
-      "scraped_at": "2026-12-02T06:20:03.048Z",
+      "scraped_at": "2026-12-03T10:51:06.774Z",
       "icon_src": "/img/apps/komoot.webp"
     },
     {
@@ -717,7 +717,7 @@
       "download_url": "https://dl.morpheapk.com/apps/letterboxd-universal-morphe-patches-v3.2.10.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-letterboxd/",
-      "scraped_at": "2026-12-02T06:20:04.403Z",
+      "scraped_at": "2026-12-03T10:51:08.814Z",
       "icon_src": "/img/apps/letterboxd.webp"
     },
     {
@@ -737,7 +737,7 @@
       "download_url": "https://dl.morpheapk.com/apps/lightroom-universal-morphe-patches-v9.1.1.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-lightroom/",
-      "scraped_at": "2026-12-02T06:20:06.345Z",
+      "scraped_at": "2026-12-03T10:51:10.327Z",
       "icon_src": "/img/apps/lightroom.webp"
     },
     {
@@ -754,10 +754,10 @@
       "description": "Lingory APK for learning everyday Korean, with hoo-dles' Enable Premium patch and no notification prompt at launch. ARM64 phones only.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe Lingory?</h2><p>Lingory teaches Korean the way people actually speak it, through short real-life expressions and conversations instead of textbook grammar drills. Part of the app is free, and the rest sits behind a Premium subscription.</p><p>This APK was patched by the community AutoBuilds pipeline with Morphe CLI and <a href=https://github.com/hoo-dles/morphe-patches target=_blank rel=noopener>hoo-dles/morphe-patches</a>, a third-party bundle rather than the official Morphe patches. It has two Lingory patches, both on by default. <em>Enable Premium</em> turns on features locked behind the subscription paywall, and <em>Block Permissions Request</em> stops the notification permission prompt that appears when the app opens. Both patches only support arm64-v8a devices and one exact Lingory version. AutoBuilds later flagged them as failing and paused Lingory builds, so this APK may stay on an older release for a while.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">Patched in this Lingory build</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-unlock text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Enable Premium</h3><p class=\"small text-body-secondary mb-0\">Opens up the lessons and features the app keeps behind its subscription, per the patch description.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-bell-slash text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">No permission prompt</h3><p class=\"small text-body-secondary mb-0\"><em>Block Permissions Request</em> stops Lingory from asking for notification access every time it starts.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-cpu text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">ARM64 phones only</h3><p class=\"small text-body-secondary mb-0\">Both patches require an arm64-v8a device. Older 32-bit phones aren't supported.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-translate text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Same lessons</h3><p class=\"small text-body-secondary mb-0\">The Korean content, audio and exercises are Lingory's own and aren't changed.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">How to install Lingory</h2><ol><li>Uninstall Lingory from Google Play if you have it. This APK is signed with a different key, so Android won't install it on top.</li><li>Download the Universal APK above. You need a 64-bit ARM phone for the patches to work.</li><li>Allow installs from unknown sources when your browser asks, then install.</li><li>Open Lingory and sign in if you use an account.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">Lingory FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is the patched Lingory safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's unofficial. The community AutoBuilds pipeline patched the original Lingory APK with Morphe CLI and hoo-dles' open-source morphe-patches bundle and re-signed it. The Lingory team and the Morphe team didn't make it. Modified APKs carry risk, so install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>Will I still get study reminders?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>Probably not unless you allow notifications yourself. The Block Permissions Request patch stops the app from asking, but you can still enable notifications for Lingory in Android's app settings.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Why isn't it the latest Lingory version?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>hoo-dles' patches only work with one exact Lingory version, and AutoBuilds has paused building the app after the patches started failing. Until that changes, this is the build on offer.</div></div></div></div>",
       "icon": "/icons/morphe-lingory.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-lingory/",
-      "scraped_at": "2026-12-02T06:20:08.368Z",
+      "scraped_at": "2026-12-03T10:51:12.553Z",
       "icon_src": "/img/apps/lingory.webp"
     },
     {
@@ -777,7 +777,7 @@
       "download_url": "https://dl.morpheapk.com/apps/lumina-universal-paresh-v1.0.2.4.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-lumina/",
-      "scraped_at": "2026-12-02T06:20:10.399Z",
+      "scraped_at": "2026-12-03T10:51:14.775Z",
       "icon_src": "/img/apps/lumina.webp"
     },
     {
@@ -797,7 +797,7 @@
       "download_url": "https://dl.morpheapk.com/apps/lyfta-universal-morphe-patches-v1.575.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-lyfta/",
-      "scraped_at": "2026-12-02T06:20:11.674Z",
+      "scraped_at": "2026-12-03T10:51:16.749Z",
       "icon_src": "/img/apps/lyfta.webp"
     },
     {
@@ -817,7 +817,7 @@
       "download_url": "https://dl.morpheapk.com/apps/macrodroid-universal-paresh-v5.62.11.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-macrodroid/",
-      "scraped_at": "2026-12-02T06:20:13.553Z",
+      "scraped_at": "2026-12-03T10:51:18.085Z",
       "icon_src": "/img/apps/macrodroid.webp"
     },
     {
@@ -837,7 +837,7 @@
       "download_url": "https://dl.morpheapk.com/apps/macrofactor-universal-morphe-patches-v5.8.13.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-macrofactor/",
-      "scraped_at": "2026-12-02T06:20:15.834Z",
+      "scraped_at": "2026-12-03T10:51:19.516Z",
       "icon_src": "/img/apps/macrofactor.webp"
     },
     {
@@ -857,7 +857,7 @@
       "download_url": "https://dl.morpheapk.com/apps/macrofactor-workout-universal-morphe-patches-v1.4.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-macrofactor-workout/",
-      "scraped_at": "2026-12-02T06:20:17.193Z",
+      "scraped_at": "2026-12-03T10:51:21.093Z",
       "icon_src": "/img/apps/macrofactor-workout.webp"
     },
     {
@@ -877,7 +877,7 @@
       "download_url": "https://dl.morpheapk.com/apps/mapy-universal-morphe-patches-v26.8.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-mapy/",
-      "scraped_at": "2026-12-02T06:20:19.073Z",
+      "scraped_at": "2026-12-03T10:51:23.070Z",
       "icon_src": "/img/apps/mapy.webp"
     },
     {
@@ -897,7 +897,7 @@
       "download_url": "https://dl.morpheapk.com/apps/mark-armeabi-v7a-paresh-v6.6.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-mark/",
-      "scraped_at": "2026-12-02T06:20:20.588Z",
+      "scraped_at": "2026-12-03T10:51:24.392Z",
       "icon_src": "/img/apps/mark.webp"
     },
     {
@@ -917,7 +917,7 @@
       "download_url": "https://dl.morpheapk.com/apps/meme-universal-morphe-patches-v4.6826.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-meme/",
-      "scraped_at": "2026-12-02T06:20:22.689Z",
+      "scraped_at": "2026-12-03T10:51:26.315Z",
       "icon_src": "/img/apps/meme.webp"
     },
     {
@@ -937,7 +937,7 @@
       "download_url": "https://dl.morpheapk.com/apps/messenger-universal-morphe-patches-v588.1.0.66.98.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-messenger/",
-      "scraped_at": "2026-12-02T06:20:24.330Z",
+      "scraped_at": "2026-12-03T10:51:28.457Z",
       "icon_src": "/img/apps/messenger.webp"
     },
     {
@@ -957,7 +957,7 @@
       "download_url": "https://dl.morpheapk.com/apps/mimo-universal-morphe-patches-v9.30.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-mimo/",
-      "scraped_at": "2026-12-02T06:20:26.072Z",
+      "scraped_at": "2026-12-03T10:51:30.232Z",
       "icon_src": "/img/apps/mimo.webp"
     },
     {
@@ -977,7 +977,7 @@
       "download_url": "https://dl.morpheapk.com/apps/mirinae-universal-morphe-patches-v2.2.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-mirinae/",
-      "scraped_at": "2026-12-02T06:20:27.613Z",
+      "scraped_at": "2026-12-03T10:51:32.027Z",
       "icon_src": "/img/apps/mirinae.webp"
     },
     {
@@ -997,7 +997,7 @@
       "download_url": "https://dl.morpheapk.com/apps/mladinska-universal-revanced-patches-v1.30.4.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-mladinska/",
-      "scraped_at": "2026-12-02T06:20:29.058Z",
+      "scraped_at": "2026-12-03T10:51:34.197Z",
       "icon_src": "/img/apps/mladinska.webp"
     },
     {
@@ -1017,7 +1017,7 @@
       "download_url": "https://dl.morpheapk.com/apps/my-expenses-universal-morphe-patches-v4.1.1.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-my-expenses/",
-      "scraped_at": "2026-12-02T06:20:30.747Z",
+      "scraped_at": "2026-12-03T10:51:35.892Z",
       "icon_src": "/img/apps/my-expenses.webp"
     },
     {
@@ -1037,7 +1037,7 @@
       "download_url": "https://dl.morpheapk.com/apps/myfitnesspal-universal-morphe-patches-v26.46.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-myfitnesspal/",
-      "scraped_at": "2026-12-02T06:20:32.305Z",
+      "scraped_at": "2026-12-03T10:51:37.219Z",
       "icon_src": "/img/apps/myfitnesspal.webp"
     },
     {
@@ -1057,7 +1057,7 @@
       "download_url": "https://dl.morpheapk.com/apps/niagara-universal-morphe-patches-v1.16.39.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-niagara/",
-      "scraped_at": "2026-12-02T06:20:34.212Z",
+      "scraped_at": "2026-12-03T10:51:39.166Z",
       "icon_src": "/img/apps/niagara.webp"
     },
     {
@@ -1077,7 +1077,7 @@
       "download_url": "https://dl.morpheapk.com/apps/nomone-universal-morphe-patches-v1.9.3-storage.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-nomone/",
-      "scraped_at": "2026-12-02T06:20:36.207Z",
+      "scraped_at": "2026-12-03T10:51:41.373Z",
       "icon_src": "/img/apps/nomone.webp"
     },
     {
@@ -1097,7 +1097,7 @@
       "download_url": "https://dl.morpheapk.com/apps/nova-universal-dropped-v9.0.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-nova/",
-      "scraped_at": "2026-12-02T06:20:38.265Z",
+      "scraped_at": "2026-12-03T10:51:42.942Z",
       "icon_src": "/img/apps/nova.webp"
     },
     {
@@ -1114,10 +1114,10 @@
       "description": "Material Capsule APK (island-style shortcuts, media controls and notifications) built with Morphe CLI and community patches. Unofficial build, no root.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe Number?</h2><p>Despite the short name on this page, the app inside is Material Capsule: Island-Style by Vladimir Pryshedko. It adds a pill-shaped 'island' at the top of the screen that shows media controls, notifications and shortcuts, similar to the Dynamic Island on recent iPhones. To do that, it needs a few special Android permissions such as notification access.</p><p>This APK came out of the community AutoBuilds pipeline and was built with Morphe CLI and a community patch bundle, not the official Morphe patches. We couldn't pin down which bundle or patches were used: the pipeline's records for this app changed sources over time, and none of the patch lists we checked still include Material Capsule. So it's not clear which paid features, if any, this build unlocks. Treat it as unverified.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">What we can say about this build</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-phone-flip text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Island at the top of the screen</h3><p class=\"small text-body-secondary mb-0\">Media controls, notifications and shortcuts in a floating capsule, which is the app's own design.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-patch-question text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Patches not confirmed</h3><p class=\"small text-body-secondary mb-0\">The bundle behind this APK couldn't be identified, so its changes can't be listed.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-shield-check text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Same permissions as the store app</h3><p class=\"small text-body-secondary mb-0\">Expect the same special access requests as the Play Store version, like notification access.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-info-circle text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Community build</h3><p class=\"small text-body-secondary mb-0\">Made by the AutoBuilds pipeline, not by Vladimir Pryshedko or the Morphe team.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Installing Material Capsule</h2><ol><li>Uninstall Material Capsule from Google Play if it's installed. Android won't install this APK over an app signed by a different developer key.</li><li>Download the Universal APK from the box above.</li><li>Allow your browser to install unknown apps, then install the file.</li><li>Open the app and walk through its permission screens so the island can appear.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">Material Capsule FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is this Material Capsule APK safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's unofficial. The community AutoBuilds pipeline patched the original APK with Morphe CLI and a community patch bundle we couldn't identify, then re-signed it. The developer and the Morphe team didn't make it. Because the app asks for notification access, a modified build deserves extra caution. Install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>Why is this page called Number?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>That's the short name the build pipeline uses for this app. The APK itself is Material Capsule: Island-Style, package com.pryshedko.mtisland.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Does it unlock the Pro features?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>We can't confirm it. The patch bundle used for this build couldn't be pinned down, so we don't know what it changes.</div></div></div></div>",
       "icon": "/icons/morphe-number.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-number/",
-      "scraped_at": "2026-12-02T06:20:39.873Z",
+      "scraped_at": "2026-12-03T10:51:44.976Z",
       "icon_src": "/img/apps/number.webp"
     },
     {
@@ -1137,7 +1137,7 @@
       "download_url": "https://dl.morpheapk.com/apps/pandora-universal-morphe-patches-v2611.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-pandora/",
-      "scraped_at": "2026-12-02T06:20:41.160Z",
+      "scraped_at": "2026-12-03T10:51:47.013Z",
       "icon_src": "/img/apps/pandora.webp"
     },
     {
@@ -1157,7 +1157,7 @@
       "download_url": "https://dl.morpheapk.com/apps/park4night-universal-morphe-patches-v7.1.62.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-park4night/",
-      "scraped_at": "2026-12-02T06:20:42.901Z",
+      "scraped_at": "2026-12-03T10:51:49.118Z",
       "icon_src": "/img/apps/park4night.webp"
     },
     {
@@ -1177,7 +1177,7 @@
       "download_url": "https://dl.morpheapk.com/apps/photomath-universal-devanced-v8.48.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-photomath/",
-      "scraped_at": "2026-12-02T06:20:44.664Z",
+      "scraped_at": "2026-12-03T10:51:50.503Z",
       "icon_src": "/img/apps/photomath.webp"
     },
     {
@@ -1197,7 +1197,7 @@
       "download_url": "https://dl.morpheapk.com/apps/pinterest-universal-morphe-patches-v14.45.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-pinterest/",
-      "scraped_at": "2026-12-02T06:20:46.035Z",
+      "scraped_at": "2026-12-03T10:51:51.858Z",
       "icon_src": "/img/apps/pinterest.webp"
     },
     {
@@ -1217,7 +1217,7 @@
       "download_url": "https://dl.morpheapk.com/apps/pixiv-universal-morphe-patches-v6.203.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-pixiv/",
-      "scraped_at": "2026-12-02T06:20:48.082Z",
+      "scraped_at": "2026-12-03T10:51:53.659Z",
       "icon_src": "/img/apps/pixiv.webp"
     },
     {
@@ -1237,7 +1237,7 @@
       "download_url": "https://dl.morpheapk.com/apps/podcast-universal-morphe-patches-v2026.15.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-podcast/",
-      "scraped_at": "2026-12-02T06:20:50.040Z",
+      "scraped_at": "2026-12-03T10:51:55.504Z",
       "icon_src": "/img/apps/podcast.webp"
     },
     {
@@ -1257,7 +1257,7 @@
       "download_url": "https://dl.morpheapk.com/apps/pokecardex-arm64-v8a-morphe-patches-v8.7.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-pokecardex/",
-      "scraped_at": "2026-12-02T06:20:52.131Z",
+      "scraped_at": "2026-12-03T10:51:57.126Z",
       "icon_src": "/img/apps/pokecardex.webp"
     },
     {
@@ -1277,7 +1277,7 @@
       "download_url": "https://dl.morpheapk.com/apps/prime-video-universal-morphe-patches-v3.0.482.2147.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-prime-video/",
-      "scraped_at": "2026-12-02T06:20:53.999Z",
+      "scraped_at": "2026-12-03T10:51:58.841Z",
       "icon_src": "/img/apps/prime-video.webp"
     },
     {
@@ -1297,7 +1297,7 @@
       "download_url": "https://dl.morpheapk.com/apps/prompter-universal-paresh-v6.8.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-prompter/",
-      "scraped_at": "2026-12-02T06:20:55.660Z",
+      "scraped_at": "2026-12-03T10:52:00.195Z",
       "icon_src": "/img/apps/prompter.webp"
     },
     {
@@ -1317,7 +1317,7 @@
       "download_url": "https://dl.morpheapk.com/apps/proton-mail-universal-morphe-patches-v7.12.4.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-proton-mail/",
-      "scraped_at": "2026-12-02T06:20:56.870Z",
+      "scraped_at": "2026-12-03T10:52:01.853Z",
       "icon_src": "/img/apps/proton-mail.webp"
     },
     {
@@ -1337,7 +1337,7 @@
       "download_url": "https://dl.morpheapk.com/apps/proton-vpn-universal-morphe-patches-v5.21.57.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-proton-vpn/",
-      "scraped_at": "2026-12-02T06:20:58.792Z",
+      "scraped_at": "2026-12-03T10:52:03.744Z",
       "icon_src": "/img/apps/proton-vpn.webp"
     },
     {
@@ -1357,7 +1357,7 @@
       "download_url": "https://dl.morpheapk.com/apps/pydroid-universal-morphe-patches-v8.72_arm64.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-pydroid/",
-      "scraped_at": "2026-12-02T06:21:00.851Z",
+      "scraped_at": "2026-12-03T10:52:05.359Z",
       "icon_src": "/img/apps/pydroid.webp"
     },
     {
@@ -1377,7 +1377,7 @@
       "download_url": "https://dl.morpheapk.com/apps/rar-universal-morphe-patches-v7.23.build134.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-rar/",
-      "scraped_at": "2026-12-02T06:21:02.623Z",
+      "scraped_at": "2026-12-03T10:52:07.055Z",
       "icon_src": "/img/apps/rar.webp"
     },
     {
@@ -1397,7 +1397,7 @@
       "download_url": "https://dl.morpheapk.com/apps/reddit-universal-morphe-v2026.40.0.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-reddit/",
-      "scraped_at": "2026-12-02T06:21:04.560Z",
+      "scraped_at": "2026-12-03T10:52:09.217Z",
       "icon_src": "/img/apps/reddit-morphe.webp"
     },
     {
@@ -1417,7 +1417,7 @@
       "download_url": "https://dl.morpheapk.com/apps/smart_launcher-universal-morphe-patches-v6.6build026.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-smart-launcher/",
-      "scraped_at": "2026-12-02T06:21:06.184Z",
+      "scraped_at": "2026-12-03T10:52:11.154Z",
       "icon_src": "/img/apps/smart_launcher.webp"
     },
     {
@@ -1437,7 +1437,7 @@
       "download_url": "https://dl.morpheapk.com/apps/snorelab-universal-morphe-patches-v2.33.7.7953.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-snorelab/",
-      "scraped_at": "2026-12-02T06:21:07.671Z",
+      "scraped_at": "2026-12-03T10:52:12.450Z",
       "icon_src": "/img/apps/snorelab.webp"
     },
     {
@@ -1457,7 +1457,7 @@
       "download_url": "https://dl.morpheapk.com/apps/sofascore-universal-morphe-patches-v26.11.09.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-sofascore/",
-      "scraped_at": "2026-12-02T06:21:09.867Z",
+      "scraped_at": "2026-12-03T10:52:14.532Z",
       "icon_src": "/img/apps/sofascore.webp"
     },
     {
@@ -1477,7 +1477,7 @@
       "download_url": "https://dl.morpheapk.com/apps/solid-universal-morphe-patches-v3.6.6.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-solid/",
-      "scraped_at": "2026-12-02T06:21:11.998Z",
+      "scraped_at": "2026-12-03T10:52:16.208Z",
       "icon_src": "/img/apps/solid.webp"
     },
     {
@@ -1497,7 +1497,7 @@
       "download_url": "https://dl.morpheapk.com/apps/soundcloud-universal-morphe-patches-v2026.11.16-release.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-soundcloud/",
-      "scraped_at": "2026-12-02T06:21:13.706Z",
+      "scraped_at": "2026-12-03T10:52:17.824Z",
       "icon_src": "/img/apps/soundcloud.webp"
     },
     {
@@ -1517,7 +1517,7 @@
       "download_url": "https://dl.morpheapk.com/apps/splitwise-universal-revanced-patches-v26.11.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-splitwise/",
-      "scraped_at": "2026-12-02T06:21:15.346Z",
+      "scraped_at": "2026-12-03T10:52:19.433Z",
       "icon_src": "/img/apps/splitwise.webp"
     },
     {
@@ -1537,7 +1537,7 @@
       "download_url": "https://dl.morpheapk.com/apps/starsense-universal-paresh-v2.0.2.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-starsense/",
-      "scraped_at": "2026-12-02T06:21:17.561Z",
+      "scraped_at": "2026-12-03T10:52:21.603Z",
       "icon_src": "/img/apps/starsense.webp"
     },
     {
@@ -1557,7 +1557,7 @@
       "download_url": "https://dl.morpheapk.com/apps/strava-universal-morphe-patches-v480.15.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-strava/",
-      "scraped_at": "2026-12-02T06:21:19.425Z",
+      "scraped_at": "2026-12-03T10:52:23.574Z",
       "icon_src": "/img/apps/strava.webp"
     },
     {
@@ -1577,7 +1577,7 @@
       "download_url": "https://dl.morpheapk.com/apps/tasker-universal-morphe-patches-v6.7.8.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-tasker/",
-      "scraped_at": "2026-12-02T06:21:21.601Z",
+      "scraped_at": "2026-12-03T10:52:24.918Z",
       "icon_src": "/img/apps/tasker.webp"
     },
     {
@@ -1597,7 +1597,7 @@
       "download_url": "https://dl.morpheapk.com/apps/telegram-universal-morphe-patches-v13.3.1.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-telegram/",
-      "scraped_at": "2026-12-02T06:21:23.304Z",
+      "scraped_at": "2026-12-03T10:52:26.258Z",
       "icon_src": "/img/apps/telegram.webp"
     },
     {
@@ -1617,7 +1617,7 @@
       "download_url": "https://dl.morpheapk.com/apps/teuida-universal-morphe-patches-v1.23.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-teuida/",
-      "scraped_at": "2026-12-02T06:21:25.089Z",
+      "scraped_at": "2026-12-03T10:52:28.329Z",
       "icon_src": "/img/apps/teuida.webp"
     },
     {
@@ -1637,7 +1637,7 @@
       "download_url": "https://dl.morpheapk.com/apps/threads-universal-morphe-patches-v434.0.0.41.74.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-threads/",
-      "scraped_at": "2026-12-02T06:21:26.478Z",
+      "scraped_at": "2026-12-03T10:52:29.958Z",
       "icon_src": "/img/apps/threads.webp"
     },
     {
@@ -1657,7 +1657,7 @@
       "download_url": "https://dl.morpheapk.com/apps/ticktick-universal-paresh-v8.2.4.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-ticktick/",
-      "scraped_at": "2026-12-02T06:21:28.297Z",
+      "scraped_at": "2026-12-03T10:52:31.707Z",
       "icon_src": "/img/apps/ticktick.webp"
     },
     {
@@ -1677,7 +1677,7 @@
       "download_url": "https://dl.morpheapk.com/apps/tiktok-universal-morphe-patches-v47.4.3.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-tiktok/",
-      "scraped_at": "2026-12-02T06:21:30.002Z",
+      "scraped_at": "2026-12-03T10:52:33.639Z",
       "icon_src": "/img/apps/tiktok.webp"
     },
     {
@@ -1697,7 +1697,7 @@
       "download_url": "https://dl.morpheapk.com/apps/trakt-universal-morphe-patches-v3.31.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-trakt/",
-      "scraped_at": "2026-12-02T06:21:31.182Z",
+      "scraped_at": "2026-12-03T10:52:35.054Z",
       "icon_src": "/img/apps/trakt.webp"
     },
     {
@@ -1717,7 +1717,7 @@
       "download_url": "https://dl.morpheapk.com/apps/truecaller-universal-morphe-patches-v26.45.5.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-truecaller/",
-      "scraped_at": "2026-12-02T06:21:33.067Z",
+      "scraped_at": "2026-12-03T10:52:37.196Z",
       "icon_src": "/img/apps/truecaller.webp"
     },
     {
@@ -1734,10 +1734,10 @@
       "description": "TTMIK Stories APK with hoo-dles' Enable Premium patch for the graded Korean stories behind the paywall. Morphe CLI community build, no root.",
       "description_html": "<h2 class=\"fw-bold mt-2 mb-3\">What is Morphe TTMIK Stories?</h2><p>TTMIK Stories is from Talk To Me In Korean, the team behind the well-known Korean lessons and podcasts. It's a reader for graded Korean stories: you pick stories that match your level and read them with audio. The free tier gives you a sample, and the full library needs a subscription.</p><p>The build here was put together by the community AutoBuilds pipeline using Morphe CLI and <a href=https://github.com/hoo-dles/morphe-patches target=_blank rel=noopener>hoo-dles/morphe-patches</a>. That's a community bundle, not the official Morphe patches. It has a single TTMIK Stories patch, <em>Enable Premium</em>, which is on by default and enables the features the app keeps behind its paywall. The patch is tied to one exact app version, so this APK won't always match what's on Google Play.</p><h2 class=\"fw-bold mt-5 mb-4 text-center\">What this build changes</h2><div class=\"row g-3\"><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-book text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Enable Premium</h3><p class=\"small text-body-secondary mb-0\">Turns on the app's subscription-only features, according to the patch description.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-headphones text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Stories and audio as usual</h3><p class=\"small text-body-secondary mb-0\">The stories and audio are TTMIK's own content. The patch doesn't alter them.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-clock-history text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Pinned to one version</h3><p class=\"small text-body-secondary mb-0\">The patch needs a specific TTMIK Stories release, so updates arrive only when hoo-dles updates the bundle.</p></div></div></div><div class=col-md-6><div class=\"d-flex align-items-start gap-3 p-3 rounded-4 bg-body-secondary h-100\"><i class=\"bi bi-cloud-slash text-primary fs-4\" aria-hidden=true></i><div><h3 class=\"h6 fw-bold mb-1\">Online content may still check</h3><p class=\"small text-body-secondary mb-0\">If a story or feature is unlocked on TTMIK's servers rather than in the app, a subscription may still be needed.</p></div></div></div></div><h2 class=\"fw-bold mt-5 mb-3\">Installing TTMIK Stories</h2><ol><li>Uninstall the Play Store version of TTMIK Stories first. Its signature is different, and Android blocks the patched APK until it's gone.</li><li>Download the Universal APK from the box above. It's the only build.</li><li>Let your browser install unknown apps, then open the file and install it.</li><li>Start the app and choose your level.</li></ol><h2 class=\"fw-bold mt-5 mb-3\">TTMIK Stories FAQ</h2><div class=\"accordion rounded-4 overflow-hidden\" id=faqAccordion><div class=accordion-item><h3 class=accordion-header id=faqHead0><button class=accordion-button type=button data-bs-toggle=collapse data-bs-target=#faqBody0 aria-expanded=true aria-controls=faqBody0>Is this TTMIK Stories APK safe?</button></h3><div id=faqBody0 class=\"accordion-collapse collapse show\" aria-labelledby=faqHead0 data-bs-parent=#faqAccordion><div class=accordion-body>It's an unofficial build. The community AutoBuilds pipeline patched the original APK with Morphe CLI and hoo-dles' open-source morphe-patches bundle and re-signed it. Talk To Me In Korean and the Morphe team didn't make it. Modified APKs carry risk, so install it only if you trust the source.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead1><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody1 aria-expanded=false aria-controls=faqBody1>Will every story open?</button></h3><div id=faqBody1 class=\"accordion-collapse collapse\" aria-labelledby=faqHead1 data-bs-parent=#faqAccordion><div class=accordion-body>Most features the app gates locally should be on, but anything TTMIK unlocks on its servers may still ask for a subscription. The patch can only change the app.</div></div></div><div class=accordion-item><h3 class=accordion-header id=faqHead2><button class=\"accordion-button collapsed\" type=button data-bs-toggle=collapse data-bs-target=#faqBody2 aria-expanded=false aria-controls=faqBody2>Why doesn't it match the Play Store version?</button></h3><div id=faqBody2 class=\"accordion-collapse collapse\" aria-labelledby=faqHead2 data-bs-parent=#faqAccordion><div class=accordion-body>hoo-dles' Enable Premium patch only works with one exact app version. The build stays on that version until the patch is updated.</div></div></div></div>",
       "icon": "/icons/morphe-ttmik-stories.webp",
-      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.9.0/morphe-manager-2.9.0.apk",
+      "download_url": "https://github.com/MorpheApp/morphe-manager/releases/download/v2.10.2/morphe-manager-2.10.2.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-ttmik-stories/",
-      "scraped_at": "2026-12-02T06:21:35.039Z",
+      "scraped_at": "2026-12-03T10:52:38.902Z",
       "icon_src": "/img/apps/ttmik-stories.webp"
     },
     {
@@ -1757,7 +1757,7 @@
       "download_url": "https://dl.morpheapk.com/apps/tumblr-universal-morphe-patches-v45.8.0.110.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-tumblr/",
-      "scraped_at": "2026-12-02T06:21:36.311Z",
+      "scraped_at": "2026-12-03T10:52:40.679Z",
       "icon_src": "/img/apps/tumblr.webp"
     },
     {
@@ -1777,7 +1777,7 @@
       "download_url": "https://dl.morpheapk.com/apps/ventusky-universal-morphe-patches-v53.1.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-ventusky/",
-      "scraped_at": "2026-12-02T06:21:37.971Z",
+      "scraped_at": "2026-12-03T10:52:42.119Z",
       "icon_src": "/img/apps/ventusky.webp"
     },
     {
@@ -1797,7 +1797,7 @@
       "download_url": "https://dl.morpheapk.com/apps/vn-universal-paresh-v2.12.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-vn/",
-      "scraped_at": "2026-12-02T06:21:39.709Z",
+      "scraped_at": "2026-12-03T10:52:44.170Z",
       "icon_src": "/img/apps/vn.webp"
     },
     {
@@ -1817,7 +1817,7 @@
       "download_url": "https://dl.morpheapk.com/apps/wallcraft-universal-morphe-patches-v3.61.01.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-wallcraft/",
-      "scraped_at": "2026-12-02T06:21:41.643Z",
+      "scraped_at": "2026-12-03T10:52:45.927Z",
       "icon_src": "/img/apps/wallcraft.webp"
     },
     {
@@ -1837,7 +1837,7 @@
       "download_url": "https://dl.morpheapk.com/apps/webster-universal-morphe-patches-v5.6.3.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-webster/",
-      "scraped_at": "2026-12-02T06:21:43.186Z",
+      "scraped_at": "2026-12-03T10:52:48.507Z",
       "icon_src": "/img/apps/webster.webp"
     },
     {
@@ -1857,7 +1857,7 @@
       "download_url": "https://dl.morpheapk.com/apps/windscribe-universal-morphe-patches-v4.3.2360.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-windscribe/",
-      "scraped_at": "2026-12-02T06:21:44.651Z",
+      "scraped_at": "2026-12-03T10:52:49.866Z",
       "icon_src": "/img/apps/windscribe.webp"
     },
     {
@@ -1877,7 +1877,7 @@
       "download_url": "https://dl.morpheapk.com/apps/windy-universal-morphe-patches-v51.4.4.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-windy/",
-      "scraped_at": "2026-12-02T06:21:46.519Z",
+      "scraped_at": "2026-12-03T10:52:51.904Z",
       "icon_src": "/img/apps/windy.webp"
     },
     {
@@ -1897,7 +1897,7 @@
       "download_url": "https://dl.morpheapk.com/apps/wps-office-universal-morphe-patches-v26.11.1.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-wps-office/",
-      "scraped_at": "2026-12-02T06:21:48.173Z",
+      "scraped_at": "2026-12-03T10:52:53.197Z",
       "icon_src": "/img/apps/wps-office.webp"
     },
     {
@@ -1917,7 +1917,7 @@
       "download_url": "https://dl.morpheapk.com/apps/x-new-universal-piko-patches-v12.41.0-prod.01.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-x/",
-      "scraped_at": "2026-12-02T06:21:50.265Z",
+      "scraped_at": "2026-12-03T10:52:55.260Z",
       "icon_src": "/img/apps/x.webp"
     },
     {
@@ -1937,7 +1937,7 @@
       "download_url": "https://dl.morpheapk.com/apps/xodo-universal-morphe-patches-v11.2.0.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-xodo/",
-      "scraped_at": "2026-12-02T06:21:51.672Z",
+      "scraped_at": "2026-12-03T10:52:57.382Z",
       "icon_src": "/img/apps/xodo.webp"
     },
     {
@@ -1957,7 +1957,7 @@
       "download_url": "https://dl.morpheapk.com/apps/xrecorder-universal-morphe-patches-v2.5.6.1.apk",
       "popular": false,
       "source_url": "https://morpheapk.com/morphe-xrecorder/",
-      "scraped_at": "2026-12-02T06:21:53.801Z",
+      "scraped_at": "2026-12-03T10:52:58.953Z",
       "icon_src": "/img/apps/xrecorder.webp"
     },
     {
@@ -1977,7 +1977,7 @@
       "download_url": "https://dl.morpheapk.com/apps/youtube-universal-morphe-v21.30.216.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-youtube/",
-      "scraped_at": "2026-12-02T06:21:55.624Z",
+      "scraped_at": "2026-12-03T10:53:00.365Z",
       "icon_src": "/img/apps/youtube-morphe.webp"
     },
     {
@@ -1997,9 +1997,9 @@
       "download_url": "https://dl.morpheapk.com/apps/youtube-music-arm64-v8a-morphe-v9.30.53.apk",
       "popular": true,
       "source_url": "https://morpheapk.com/morphe-youtube-music/",
-      "scraped_at": "2026-12-02T06:21:57.575Z",
+      "scraped_at": "2026-12-03T10:53:02.201Z",
       "icon_src": "/img/apps/youtube-music-morphe.webp"
     }
   ],
-  "generated_at": "2026-12-02T06:21:59.307Z"
+  "generated_at": "2026-12-03T10:53:04.031Z"
 }
