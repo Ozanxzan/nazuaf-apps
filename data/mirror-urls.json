@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:25:36.978Z",
+  "generated_at": "2026-12-06T17:36:04.707Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -207,7 +207,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 91.35,
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     "morphe-geocaching": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/geocaching-universal-morphe-patches-v10.20.0.apk",
@@ -543,13 +543,13 @@
       "updated": "2026-12-05"
     },
     "morphe-pixiv": {
-      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pixiv-universal-morphe-patches-v6.196.0.apk",
-      "source": "Purple-Drain",
-      "version": "6.196.0",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/pixiv-universal-morphe-patches-v6.203.0.apk",
+      "source": "toidicakhia",
+      "version": "6.203.0",
       "arch": "universal",
-      "exact": false,
-      "size_mb": 36.79,
-      "updated": "2026-12-04"
+      "exact": true,
+      "size_mb": 35.94,
+      "updated": "2026-12-06"
     },
     "morphe-podcast": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/podcast-universal-morphe-patches-v2026.10.1.apk",
@@ -588,22 +588,22 @@
       "updated": "2026-12-04"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r010e7483e6d83c06-v7.12.1.apk",
-      "source": "rpeters1430",
-      "version": "7.12.1",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-morphe-patches-v7.12.11.apk",
+      "source": "toidicakhia",
+      "version": "7.12.11",
       "arch": "universal",
       "exact": false,
-      "size_mb": 103.57,
+      "size_mb": 105.22,
       "updated": "2026-12-06"
     },
     "morphe-proton-vpn": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.21.9.0.apk",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.3.0.apk",
       "source": "toidicakhia",
-      "version": "5.21.9.0",
+      "version": "5.22.3.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 44.78,
-      "updated": "2026-11-19"
+      "size_mb": 41.39,
+      "updated": "2026-12-06"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -630,7 +630,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 79.6,
-      "updated": "2026-12-05"
+      "updated": "2026-12-06"
     },
     "morphe-smart-launcher": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/smart_launcher-universal-morphe-patches-v6.6.build.020.apk",
@@ -669,13 +669,13 @@
       "updated": "2026-11-16"
     },
     "morphe-soundcloud": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/soundcloud-universal-morphe-patches-v2026.11.02-release.apk",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/soundcloud-universal-morphe-patches-v2026.12.03-release.apk",
       "source": "toidicakhia",
-      "version": "2026.11.02-release",
+      "version": "2026.12.03-release",
       "arch": "universal",
       "exact": false,
-      "size_mb": 55.01,
-      "updated": "2026-11-19"
+      "size_mb": 62.96,
+      "updated": "2026-12-06"
     },
     "morphe-splitwise": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/splitwise-universal-revanced-patches-v26.10.1.apk",
@@ -714,13 +714,13 @@
       "updated": "2026-12-05"
     },
     "morphe-telegram": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.2.2.apk",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.3.1.apk",
       "source": "toidicakhia",
-      "version": "13.2.2",
+      "version": "13.3.1",
       "arch": "universal",
-      "exact": false,
-      "size_mb": 62.91,
-      "updated": "2026-11-19"
+      "exact": true,
+      "size_mb": 58.29,
+      "updated": "2026-12-06"
     },
     "morphe-teuida": {
       "url": "https://github.com/Macka323/Morphe-AutoBuilds/releases/download/latest/teuida-universal-morphe-patches-v1.22.8.apk",
@@ -768,13 +768,13 @@
       "updated": "2026-12-04"
     },
     "morphe-truecaller": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/truecaller-universal-paresh-v26.10.6.apk",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/truecaller-universal-morphe-patches-v26.46.7.apk",
       "source": "toidicakhia",
-      "version": "26.10.6",
+      "version": "26.46.7",
       "arch": "universal",
       "exact": false,
-      "size_mb": 141.97,
-      "updated": "2026-11-19"
+      "size_mb": 119.16,
+      "updated": "2026-12-06"
     },
     "morphe-ttmik-stories": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ttmik-stories-universal-morphe-patches-v1.16.0.apk",
