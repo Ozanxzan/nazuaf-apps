@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:39:36.662Z",
+  "generated_at": "2026-12-06T08:25:36.978Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -219,13 +219,13 @@
       "updated": "2026-10-06"
     },
     "morphe-google-news": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/google-news-universal-morphe-patches-v5.168.0.982359681.apk",
-      "source": "rpeters1430",
-      "version": "5.168.0.982359681",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/google-news-universal-morphe-patches-v5.161.0.931240252.apk",
+      "source": "Purple-Drain",
+      "version": "5.161.0.931240252",
       "arch": "universal",
       "exact": false,
-      "size_mb": 18.44,
-      "updated": "2026-10-06"
+      "size_mb": 19.37,
+      "updated": "2026-11-16"
     },
     "morphe-google-photos": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/google-photos-arm64-v8a-akash-photos-rd99995762bddf593-v7.99.0.1007655401.apk",
@@ -246,13 +246,13 @@
       "updated": "2026-11-16"
     },
     "morphe-hevy": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/hevy-universal-morphe-patches-v3.1.14.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/hevy-universal-heval-r21b25f0986de3145-v3.3.0.apk",
       "source": "rpeters1430",
-      "version": "3.1.14",
+      "version": "3.3.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 235.38,
-      "updated": "2026-10-06"
+      "size_mb": 133.58,
+      "updated": "2026-12-05"
     },
     "morphe-ibs-paint": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ibs_paint-universal-morphe-patches-v14.0.4.apk",
@@ -471,13 +471,13 @@
       "updated": "2026-11-16"
     },
     "morphe-niagara": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/niagara-universal-d0nj-rbf85bede94ddedb9-v1.16.39.apk",
-      "source": "rpeters1430",
-      "version": "1.16.39",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/niagara-universal-morphe-patches-v1.16.40.apk",
+      "source": "Purple-Drain",
+      "version": "1.16.40",
       "arch": "universal",
-      "exact": true,
-      "size_mb": 15.75,
-      "updated": "2026-12-01"
+      "exact": false,
+      "size_mb": 15.94,
+      "updated": "2026-12-05"
     },
     "morphe-nomone": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/nomone-universal-morphe-patches-v1.9.3-storage.apk",
@@ -507,13 +507,13 @@
       "updated": "2026-07-14"
     },
     "morphe-pandora": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/pandora-universal-Hoo-ra9777de0814b98e9-v2611.3.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/pandora-universal-Hoo-re4acfe7caa269ddc-v2612.1.0.apk",
       "source": "rpeters1430",
-      "version": "2611.3",
+      "version": "2612.1.0",
       "arch": "universal",
-      "exact": true,
-      "size_mb": 65.29,
-      "updated": "2026-11-18"
+      "exact": false,
+      "size_mb": 65.99,
+      "updated": "2026-12-05"
     },
     "morphe-park4night": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/park4night-universal-morphe-patches-v7.1.11.apk",
@@ -534,13 +534,13 @@
       "updated": "2026-12-04"
     },
     "morphe-pinterest": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/pinterest-universal-morphe-patches-v14.44.0.apk",
-      "source": "toidicakhia",
-      "version": "14.44.0",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/pinterest-universal-hushpinterest-r2e9705fe601119b5-v14.45.0.apk",
+      "source": "rpeters1430",
+      "version": "14.45.0",
       "arch": "universal",
-      "exact": false,
-      "size_mb": 83.83,
-      "updated": "2026-11-19"
+      "exact": true,
+      "size_mb": 106.58,
+      "updated": "2026-12-05"
     },
     "morphe-pixiv": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pixiv-universal-morphe-patches-v6.196.0.apk",
@@ -588,13 +588,13 @@
       "updated": "2026-12-04"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r7cd47d03983dc278-v7.12.1.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r010e7483e6d83c06-v7.12.1.apk",
       "source": "rpeters1430",
       "version": "7.12.1",
       "arch": "universal",
       "exact": false,
       "size_mb": 103.57,
-      "updated": "2026-12-04"
+      "updated": "2026-12-06"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.21.9.0.apk",
@@ -705,13 +705,13 @@
       "updated": "2026-10-26"
     },
     "morphe-tasker": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-heval-r46e6c8dd4042b497-v6.7.8.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-rbec9f0814655b873-v6.7.8.apk",
       "source": "rpeters1430",
       "version": "6.7.8",
       "arch": "universal",
       "exact": true,
-      "size_mb": 49.33,
-      "updated": "2026-11-05"
+      "size_mb": 51.18,
+      "updated": "2026-12-05"
     },
     "morphe-telegram": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.2.2.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-rd0c3f74144c34277-v21.47.483.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r85e93784bdd82a27-v21.47.483.apk",
       "source": "rpeters1430",
       "version": "21.47.483",
       "arch": "universal",
       "exact": false,
-      "size_mb": 146.93,
-      "updated": "2026-12-04"
+      "size_mb": 147.88,
+      "updated": "2026-12-05"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r74104629fec02b3f-v9.47.52.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-ra6d106c1ae371a97-v9.47.52.apk",
       "source": "rpeters1430",
       "version": "9.47.52",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 86.44,
-      "updated": "2026-12-04"
+      "size_mb": 85.74,
+      "updated": "2026-12-05"
     }
   }
 }
