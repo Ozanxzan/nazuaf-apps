@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:16:21.412Z",
+  "generated_at": "2026-12-08T05:32:44.401Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -207,7 +207,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 91.35,
-      "updated": "2026-12-06"
+      "updated": "2026-12-07"
     },
     "morphe-geocaching": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/geocaching-universal-morphe-patches-v10.20.0.apk",
@@ -567,7 +567,7 @@
       "arch": "arm64-v8a",
       "exact": true,
       "size_mb": 71.65,
-      "updated": "2026-12-04"
+      "updated": "2026-12-07"
     },
     "morphe-prime-video": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/prime-video-universal-morphe-patches-v3.0.470.1047.apk",
@@ -858,13 +858,13 @@
       "updated": "2026-11-16"
     },
     "morphe-x": {
-      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/x-universal-piko-patches-v12.19.1-release.0.apk",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/x-universal-piko-patches-v12.48.1-prod.01.apk",
       "source": "Purple-Drain",
-      "version": "12.19.1-release.0",
+      "version": "12.48.1-prod.01",
       "arch": "universal",
       "exact": false,
-      "size_mb": 157.49,
-      "updated": "2026-12-04"
+      "size_mb": 140.64,
+      "updated": "2026-12-07"
     },
     "morphe-xodo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/xodo-universal-morphe-patches-v11.2.0.apk",
