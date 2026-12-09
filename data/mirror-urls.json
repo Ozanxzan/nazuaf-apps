@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:03:07.199Z",
+  "generated_at": "2026-12-09T12:12:31.534Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r2c5d8c3c8f344dab-v21.49.124.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-rddfa9b1ae02e2f92-v21.49.124.apk",
       "source": "rpeters1430",
       "version": "21.49.124",
       "arch": "universal",
       "exact": false,
-      "size_mb": 159.59,
-      "updated": "2026-12-08"
+      "size_mb": 159.74,
+      "updated": "2026-12-09"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r0f174b9db65ae643-v9.49.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r1f3b63e30a7c265a-v9.49.51.apk",
       "source": "rpeters1430",
       "version": "9.49.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 87.18,
-      "updated": "2026-12-08"
+      "size_mb": 87.37,
+      "updated": "2026-12-09"
     }
   }
 }
