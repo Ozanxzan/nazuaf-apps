@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:33:18.384Z",
+  "generated_at": "2026-12-11T02:13:31.680Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -324,7 +324,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 130.04,
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     "morphe-lightroom": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/lightroom-universal-morphe-patches-v11.5.31.apk",
@@ -624,12 +624,12 @@
       "updated": "2026-12-04"
     },
     "morphe-reddit": {
-      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/reddit-universal-morphe-v2026.40.0.apk",
-      "source": "Purple-Drain",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/reddit-universal-morphe-v2026.40.0.apk",
+      "source": "toidicakhia",
       "version": "2026.40.0",
       "arch": "universal",
       "exact": true,
-      "size_mb": 79.6,
+      "size_mb": 102.61,
       "updated": "2026-12-06"
     },
     "morphe-smart-launcher": {
@@ -837,7 +837,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 57.95,
-      "updated": "2026-12-03"
+      "updated": "2026-12-10"
     },
     "morphe-windy": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/windy-universal-morphe-patches-v51.0.1.apk",
