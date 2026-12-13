@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:46:50.766Z",
+  "generated_at": "2026-12-13T14:01:55.820Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -228,13 +228,13 @@
       "updated": "2026-11-16"
     },
     "morphe-google-photos": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/google-photos-arm64-v8a-akash-photos-rd99995762bddf593-v7.99.0.1007655401.apk",
-      "source": "rpeters1430",
-      "version": "7.99.0.1007655401",
-      "arch": "arm64-v8a",
-      "exact": true,
-      "size_mb": 98.45,
-      "updated": "2026-11-27"
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/google-photos-universal-akash-photos-v8.3.0.1032258758.apk",
+      "source": "Purple-Drain",
+      "version": "8.3.0.1032258758",
+      "arch": "universal",
+      "exact": false,
+      "size_mb": 120.51,
+      "updated": "2026-12-12"
     },
     "morphe-hellochinese": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/hellochinese-universal-morphe-patches-v7.11.0.apk",
@@ -588,13 +588,13 @@
       "updated": "2026-12-11"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-rc25eed2dea6c4079-v7.12.13.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-rf4bf14d4216d3106-v7.12.13.apk",
       "source": "rpeters1430",
       "version": "7.12.13",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.74,
-      "updated": "2026-12-12"
+      "size_mb": 105.75,
+      "updated": "2026-12-13"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.3.0.apk",
@@ -705,13 +705,13 @@
       "updated": "2026-10-26"
     },
     "morphe-tasker": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-r03b7a536b7696fbb-v6.7.8.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-re0c094e7c4a02f6f-v6.7.8.apk",
       "source": "rpeters1430",
       "version": "6.7.8",
       "arch": "universal",
       "exact": true,
-      "size_mb": 51.18,
-      "updated": "2026-12-07"
+      "size_mb": 51.19,
+      "updated": "2026-12-13"
     },
     "morphe-telegram": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.3.1.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r15aa9523282e1761-v21.49.127-SECONDARY.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-ra5f1bb01fde43b71-v21.49.127-SECONDARY.apk",
       "source": "rpeters1430",
       "version": "21.49.127-SECONDARY",
       "arch": "universal",
       "exact": false,
-      "size_mb": 160.14,
-      "updated": "2026-12-12"
+      "size_mb": 160.19,
+      "updated": "2026-12-13"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r346585c154ab4cf8-v9.49.53.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r4e9c10c26f6432a6-v9.49.53.apk",
       "source": "rpeters1430",
       "version": "9.49.53",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 87.51,
-      "updated": "2026-12-12"
+      "size_mb": 87.56,
+      "updated": "2026-12-13"
     }
   }
 }
