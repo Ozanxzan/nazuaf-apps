@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:03:27.185Z",
+  "generated_at": "2026-12-18T20:56:36.933Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -588,13 +588,13 @@
       "updated": "2026-12-11"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r293fb3263f44e4a2-v7.12.13.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r85a440316ef65839-v7.12.13.apk",
       "source": "rpeters1430",
       "version": "7.12.13",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.75,
-      "updated": "2026-12-17"
+      "size_mb": 105.81,
+      "updated": "2026-12-18"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.3.0.apk",
@@ -602,8 +602,8 @@
       "version": "5.22.3.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 41.43,
-      "updated": "2026-12-16"
+      "size_mb": 41.49,
+      "updated": "2026-12-18"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -674,8 +674,8 @@
       "version": "2026.12.04-release",
       "arch": "universal",
       "exact": false,
-      "size_mb": 56.93,
-      "updated": "2026-12-17"
+      "size_mb": 56.95,
+      "updated": "2026-12-18"
     },
     "morphe-splitwise": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/splitwise-universal-revanced-patches-v26.10.1.apk",
@@ -705,13 +705,13 @@
       "updated": "2026-10-26"
     },
     "morphe-tasker": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-ra4b58f27c08fb346-v6.7.8.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-r669dd3784f8b2038-v6.7.8.apk",
       "source": "rpeters1430",
       "version": "6.7.8",
       "arch": "universal",
       "exact": true,
       "size_mb": 51.25,
-      "updated": "2026-12-16"
+      "updated": "2026-12-18"
     },
     "morphe-telegram": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.4.6.apk",
@@ -719,8 +719,8 @@
       "version": "13.4.6",
       "arch": "universal",
       "exact": false,
-      "size_mb": 65.76,
-      "updated": "2026-12-16"
+      "size_mb": 65.78,
+      "updated": "2026-12-18"
     },
     "morphe-teuida": {
       "url": "https://github.com/Macka323/Morphe-AutoBuilds/releases/download/latest/teuida-universal-morphe-patches-v1.22.8.apk",
@@ -792,7 +792,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 40.57,
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     "morphe-ventusky": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ventusky-universal-morphe-patches-v53.1.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r84ec6fa9a64acc48-v21.49.128.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r4a6396e3d19ad3fd-v21.50.522.apk",
       "source": "rpeters1430",
-      "version": "21.49.128",
+      "version": "21.50.522",
       "arch": "universal",
       "exact": false,
-      "size_mb": 159.96,
-      "updated": "2026-12-17"
+      "size_mb": 156.8,
+      "updated": "2026-12-18"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r5e38684d0f93fe15-v9.50.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r66f084797e411aa5-v9.50.51.apk",
       "source": "rpeters1430",
       "version": "9.50.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 87.72,
-      "updated": "2026-12-17"
+      "size_mb": 87.77,
+      "updated": "2026-12-18"
     }
   }
 }
