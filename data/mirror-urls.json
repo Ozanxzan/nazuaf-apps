@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:49:45.180Z",
+  "generated_at": "2026-12-20T20:25:45.176Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -548,8 +548,8 @@
       "version": "6.203.0",
       "arch": "universal",
       "exact": true,
-      "size_mb": 36.32,
-      "updated": "2026-12-16"
+      "size_mb": 36.33,
+      "updated": "2026-12-20"
     },
     "morphe-podcast": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/podcast-universal-morphe-patches-v2026.10.1.apk",
@@ -588,13 +588,13 @@
       "updated": "2026-12-11"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r85a440316ef65839-v7.12.13.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r0fff1be6f854a44e-v7.12.13.apk",
       "source": "rpeters1430",
       "version": "7.12.13",
       "arch": "universal",
       "exact": false,
       "size_mb": 105.81,
-      "updated": "2026-12-18"
+      "updated": "2026-12-20"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.3.0.apk",
@@ -603,7 +603,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 41.49,
-      "updated": "2026-12-18"
+      "updated": "2026-12-20"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -756,7 +756,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 526.78,
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     "morphe-trakt": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/trakt-universal-pixelpusher-r61f37643e2ffda6b-v3.34.1.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-rdaeedbb0bf96c5d6-v21.50.523.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r2688b09885ef0993-v21.50.523.apk",
       "source": "rpeters1430",
       "version": "21.50.523",
       "arch": "universal",
       "exact": false,
-      "size_mb": 157.11,
-      "updated": "2026-12-19"
+      "size_mb": 157.16,
+      "updated": "2026-12-20"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r347ca22b1a193302-v9.50.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r006787ebf23637b9-v9.50.51.apk",
       "source": "rpeters1430",
       "version": "9.50.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 87.78,
-      "updated": "2026-12-19"
+      "size_mb": 87.94,
+      "updated": "2026-12-20"
     }
   }
 }
