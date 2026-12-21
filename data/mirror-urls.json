@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:41:23.270Z",
+  "generated_at": "2026-12-21T18:25:11.367Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -588,12 +588,12 @@
       "updated": "2026-12-21"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r388edd076a7e4f08-v7.12.13.apk",
-      "source": "rpeters1430",
-      "version": "7.12.13",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-morphe-patches-v7.12.14.apk",
+      "source": "toidicakhia",
+      "version": "7.12.14",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.81,
+      "size_mb": 105.86,
       "updated": "2026-12-21"
     },
     "morphe-proton-vpn": {
@@ -603,7 +603,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 41.49,
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -720,7 +720,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 65.78,
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     "morphe-teuida": {
       "url": "https://github.com/Macka323/Morphe-AutoBuilds/releases/download/latest/teuida-universal-morphe-patches-v1.22.8.apk",
@@ -756,7 +756,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 526.78,
-      "updated": "2026-12-20"
+      "updated": "2026-12-21"
     },
     "morphe-trakt": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/trakt-universal-morphe-patches-v3.34.1.apk",
@@ -773,8 +773,8 @@
       "version": "26.49.9",
       "arch": "universal",
       "exact": false,
-      "size_mb": 121,
-      "updated": "2026-12-19"
+      "size_mb": 121.03,
+      "updated": "2026-12-21"
     },
     "morphe-ttmik-stories": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ttmik-stories-universal-morphe-patches-v1.16.0.apk",
