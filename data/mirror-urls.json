@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:25:11.367Z",
+  "generated_at": "2026-12-22T07:13:28.523Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -323,8 +323,8 @@
       "version": "3.2.10",
       "arch": "universal",
       "exact": true,
-      "size_mb": 130.04,
-      "updated": "2026-12-11"
+      "size_mb": 128.22,
+      "updated": "2026-12-22"
     },
     "morphe-lightroom": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/lightroom-universal-morphe-patches-v11.5.31.apk",
@@ -837,7 +837,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 57.95,
-      "updated": "2026-12-17"
+      "updated": "2026-12-22"
     },
     "morphe-windy": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/windy-universal-morphe-patches-v51.0.1.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r29f2e1b9da9385ae-v21.50.524.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r47fe9b67844bd517-v21.50.524.apk",
       "source": "rpeters1430",
       "version": "21.50.524",
       "arch": "universal",
       "exact": false,
-      "size_mb": 157.18,
-      "updated": "2026-12-21"
+      "size_mb": 157.17,
+      "updated": "2026-12-22"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r6127df54725b2874-v9.51.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-rb238b5b512d37698-v9.51.51.apk",
       "source": "rpeters1430",
       "version": "9.51.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 88.83,
-      "updated": "2026-12-21"
+      "size_mb": 89.83,
+      "updated": "2026-12-22"
     }
   }
 }
