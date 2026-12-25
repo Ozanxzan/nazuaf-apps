@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:46:39.465Z",
+  "generated_at": "2026-12-25T16:07:50.555Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -705,13 +705,13 @@
       "updated": "2026-10-26"
     },
     "morphe-tasker": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-r8136551c2a6c8d61-v6.7.8.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/tasker-universal-loki-r608d8b28167044fa-v6.7.8.apk",
       "source": "rpeters1430",
       "version": "6.7.8",
       "arch": "universal",
       "exact": true,
       "size_mb": 51.25,
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     "morphe-telegram": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/telegram-universal-morphe-patches-v13.4.6.apk",
@@ -792,7 +792,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 40.57,
-      "updated": "2026-12-21"
+      "updated": "2026-12-25"
     },
     "morphe-ventusky": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ventusky-universal-morphe-patches-v53.1.apk",
@@ -858,13 +858,13 @@
       "updated": "2026-11-16"
     },
     "morphe-x": {
-      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/x-universal-piko-patches-v12.48.1-prod.01.apk",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/x-universal-piko-patches-v12.53.0-prod.01.apk",
       "source": "Purple-Drain",
-      "version": "12.48.1-prod.01",
+      "version": "12.53.0-prod.01",
       "arch": "universal",
       "exact": false,
-      "size_mb": 140.64,
-      "updated": "2026-12-21"
+      "size_mb": 142.01,
+      "updated": "2026-12-25"
     },
     "morphe-xodo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/xodo-universal-morphe-patches-v11.2.0.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r6405439300178422-v21.50.524.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r5e40096bac1a7b69-v21.50.524.apk",
       "source": "rpeters1430",
       "version": "21.50.524",
       "arch": "universal",
       "exact": false,
-      "size_mb": 157.46,
-      "updated": "2026-12-24"
+      "size_mb": 157.63,
+      "updated": "2026-12-25"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r00809202b64774cd-v9.51.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r353d83da20313de4-v9.51.51.apk",
       "source": "rpeters1430",
       "version": "9.51.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 90.01,
-      "updated": "2026-12-24"
+      "size_mb": 90.02,
+      "updated": "2026-12-25"
     }
   }
 }
