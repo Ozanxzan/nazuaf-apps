@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:55:41.592Z",
+  "generated_at": "2026-12-26T15:27:48.136Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -282,13 +282,13 @@
       "updated": "2026-11-16"
     },
     "morphe-instagram": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/instagram-arm64-v8a-morphe-patches-v459.0.0.47.68.apk",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/instagram-arm64-v8a-morphe-patches-v460.0.0.45.74.apk",
       "source": "toidicakhia",
-      "version": "459.0.0.47.68",
+      "version": "460.0.0.45.74",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 531.72,
-      "updated": "2026-12-16"
+      "size_mb": 213.69,
+      "updated": "2026-12-26"
     },
     "morphe-kakaotalk": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kakaotalk-universal-revanced-patches-v26.10.2.apk",
@@ -594,7 +594,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 105.9,
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.38.0.apk",
@@ -602,8 +602,8 @@
       "version": "5.22.38.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 30.53,
-      "updated": "2026-12-25"
+      "size_mb": 41.88,
+      "updated": "2026-12-26"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
