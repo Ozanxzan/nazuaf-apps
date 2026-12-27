@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:47:15.602Z",
+  "generated_at": "2026-12-27T15:50:06.742Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -288,7 +288,7 @@
       "arch": "arm64-v8a",
       "exact": false,
       "size_mb": 213.69,
-      "updated": "2026-12-26"
+      "updated": "2026-12-27"
     },
     "morphe-kakaotalk": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kakaotalk-universal-revanced-patches-v26.10.2.apk",
@@ -593,8 +593,8 @@
       "version": "7.12.14",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.9,
-      "updated": "2026-12-26"
+      "size_mb": 105.97,
+      "updated": "2026-12-27"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.38.0.apk",
@@ -602,8 +602,8 @@
       "version": "5.22.38.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 41.88,
-      "updated": "2026-12-26"
+      "size_mb": 41.94,
+      "updated": "2026-12-27"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -675,7 +675,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 57,
-      "updated": "2026-12-24"
+      "updated": "2026-12-27"
     },
     "morphe-splitwise": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/splitwise-universal-revanced-patches-v26.10.1.apk",
