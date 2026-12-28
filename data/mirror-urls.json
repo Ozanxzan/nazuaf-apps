@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:14:25.432Z",
+  "generated_at": "2026-12-28T07:37:41.936Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -18,7 +18,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 64.76,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-avocards": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/avocards-universal-morphe-patches-v3.0.18.apk",
@@ -72,7 +72,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 51.85,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-crex": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/crex-universal-paresh-v26.04.05.apk",
@@ -108,7 +108,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 46.54,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-documentscanner": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/documentscanner-universal-paresh-v6.8.18.apk",
@@ -117,7 +117,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 123.43,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-duolingo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/duolingo-universal-morphe-patches-v6.98.4.apk",
@@ -153,7 +153,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 62.33,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-fing": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/fing-universal-paresh-v12.12.0.apk",
@@ -162,7 +162,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 15.04,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-flatastic": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/flatastic-universal-revanced-patches-v3.16.1.apk",
@@ -234,7 +234,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 120.51,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-hellochinese": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/hellochinese-universal-morphe-patches-v7.11.0.apk",
@@ -323,8 +323,8 @@
       "version": "3.2.10",
       "arch": "universal",
       "exact": true,
-      "size_mb": 128.22,
-      "updated": "2026-12-22"
+      "size_mb": 128.2,
+      "updated": "2026-12-28"
     },
     "morphe-lightroom": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/lightroom-universal-morphe-patches-v11.5.31.apk",
@@ -351,7 +351,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 10.76,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-lyfta": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/lyfta-universal-morphe-patches-v1.599.apk",
@@ -369,7 +369,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 69.19,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-macrofactor": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/macrofactor-universal-morphe-patches-v5.7.9.apk",
@@ -396,7 +396,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 94.47,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-mark": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/mark-universal-paresh-v6.6.apk",
@@ -405,7 +405,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 7.68,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-meme": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/meme-universal-morphe-patches-v4.6826.apk",
@@ -477,7 +477,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 18.23,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-nomone": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/nomone-universal-morphe-patches-v1.9.3-storage.apk",
@@ -522,7 +522,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 26.85,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-photomath": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/photomath-universal-devanced-v8.48.0.apk",
@@ -531,7 +531,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 16.26,
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     "morphe-pinterest": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/pinterest-universal-hushpinterest-rd2acdff79f51f47c-v14.47.0.apk",
@@ -567,7 +567,7 @@
       "arch": "arm64-v8a",
       "exact": true,
       "size_mb": 71.65,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-prime-video": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/prime-video-universal-morphe-patches-v3.0.470.1047.apk",
@@ -585,7 +585,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 43.22,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-proton-mail": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-morphe-patches-v7.12.14.apk",
@@ -620,8 +620,8 @@
       "version": "7.23.build134",
       "arch": "universal",
       "exact": true,
-      "size_mb": 4.3,
-      "updated": "2026-12-21"
+      "size_mb": 7.07,
+      "updated": "2026-12-28"
     },
     "morphe-reddit": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/reddit-universal-morphe-v2026.40.0.apk",
@@ -693,7 +693,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 108.27,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-strava": {
       "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/strava-universal-rushiranpise-dev-r0e12b380725ff3a3-v480.15.apk",
@@ -737,8 +737,8 @@
       "version": "434.0.0.41.74",
       "arch": "universal",
       "exact": true,
-      "size_mb": 132.54,
-      "updated": "2026-12-27"
+      "size_mb": 132.52,
+      "updated": "2026-12-28"
     },
     "morphe-ticktick": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ticktick-universal-paresh-v8.2.4.0.apk",
@@ -747,7 +747,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 56.02,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-tiktok": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/tiktok-universal-morphe-patches-v48.3.3.apk",
@@ -759,13 +759,13 @@
       "updated": "2026-12-24"
     },
     "morphe-trakt": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/trakt-universal-pixelpusher-rd4b5b36570dc3aa9-v3.34.2.apk",
-      "source": "rpeters1430",
-      "version": "3.34.2",
+      "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/trakt-universal-morphe-patches-v3.34.3.apk",
+      "source": "Purple-Drain",
+      "version": "3.34.3",
       "arch": "universal",
       "exact": false,
-      "size_mb": 34.77,
-      "updated": "2026-12-24"
+      "size_mb": 45.34,
+      "updated": "2026-12-28"
     },
     "morphe-truecaller": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/truecaller-universal-morphe-patches-v26.49.9.apk",
@@ -792,7 +792,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 40.57,
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     "morphe-ventusky": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ventusky-universal-morphe-patches-v53.1.apk",
@@ -810,7 +810,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 306.59,
-      "updated": "2026-12-21"
+      "updated": "2026-12-28"
     },
     "morphe-wallcraft": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/wallcraft-universal-morphe-patches-v3.61.01.apk",
@@ -837,7 +837,7 @@
       "arch": "universal",
       "exact": true,
       "size_mb": 57.95,
-      "updated": "2026-12-22"
+      "updated": "2026-12-28"
     },
     "morphe-windy": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/windy-universal-morphe-patches-v51.0.1.apk",
@@ -864,7 +864,7 @@
       "arch": "universal",
       "exact": false,
       "size_mb": 142.01,
-      "updated": "2026-12-25"
+      "updated": "2026-12-28"
     },
     "morphe-xodo": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/xodo-universal-morphe-patches-v11.2.0.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-rf070c33d5dbdbb9f-v21.50.524.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r2da5ef9e4b092871-v21.51.370.apk",
       "source": "rpeters1430",
-      "version": "21.50.524",
+      "version": "21.51.370",
       "arch": "universal",
       "exact": false,
-      "size_mb": 158.35,
-      "updated": "2026-12-27"
+      "size_mb": 159.96,
+      "updated": "2026-12-28"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r6fa0c62cec62c02f-v9.51.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r2a2b888c93f2bd5a-v9.51.51.apk",
       "source": "rpeters1430",
       "version": "9.51.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 90.79,
-      "updated": "2026-12-27"
+      "size_mb": 90.77,
+      "updated": "2026-12-28"
     }
   }
 }
