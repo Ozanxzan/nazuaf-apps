@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:51:40.296Z",
+  "generated_at": "2026-12-29T16:55:08.805Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -588,13 +588,13 @@
       "updated": "2026-12-28"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-morphe-patches-v7.12.14.apk",
-      "source": "toidicakhia",
-      "version": "7.12.14",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r7f05fb45f55d8298-v7.12.13.apk",
+      "source": "rpeters1430",
+      "version": "7.12.13",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.97,
-      "updated": "2026-12-28"
+      "size_mb": 105.92,
+      "updated": "2026-12-29"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.38.0.apk",
@@ -602,8 +602,8 @@
       "version": "5.22.38.0",
       "arch": "universal",
       "exact": false,
-      "size_mb": 41.94,
-      "updated": "2026-12-28"
+      "size_mb": 42.26,
+      "updated": "2026-12-29"
     },
     "morphe-pydroid": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/pydroid-universal-morphe-patches-v8.3_arm64.apk",
@@ -773,8 +773,8 @@
       "version": "26.49.9",
       "arch": "universal",
       "exact": false,
-      "size_mb": 121.03,
-      "updated": "2026-12-21"
+      "size_mb": 121.19,
+      "updated": "2026-12-29"
     },
     "morphe-ttmik-stories": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ttmik-stories-universal-morphe-patches-v1.16.0.apk",
