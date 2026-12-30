@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:34:03.053Z",
+  "generated_at": "2026-12-30T07:31:45.907Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -246,13 +246,13 @@
       "updated": "2026-11-16"
     },
     "morphe-hevy": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/hevy-universal-heval-rac9b8bc88e0c0a06-v3.6.0.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/hevy-universal-heval-r258257660714b890-v3.6.2.apk",
       "source": "rpeters1430",
-      "version": "3.6.0",
+      "version": "3.6.2",
       "arch": "universal",
       "exact": false,
-      "size_mb": 176.25,
-      "updated": "2026-12-21"
+      "size_mb": 194.67,
+      "updated": "2026-12-30"
     },
     "morphe-ibs-paint": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/ibs_paint-universal-morphe-patches-v14.0.4.apk",
@@ -588,13 +588,13 @@
       "updated": "2026-12-28"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-r7f05fb45f55d8298-v7.12.13.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-rc8548c14d38f625f-v7.12.13.apk",
       "source": "rpeters1430",
       "version": "7.12.13",
       "arch": "universal",
       "exact": false,
-      "size_mb": 105.92,
-      "updated": "2026-12-29"
+      "size_mb": 106.01,
+      "updated": "2026-12-30"
     },
     "morphe-proton-vpn": {
       "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-vpn-universal-morphe-patches-v5.22.38.0.apk",
@@ -885,22 +885,22 @@
       "updated": "2026-11-16"
     },
     "morphe-youtube": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r7cb5fa870c3b30db-v21.51.370.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-universal-morphe-r46d0b3148d9c0cd0-v21.51.370.apk",
       "source": "rpeters1430",
       "version": "21.51.370",
       "arch": "universal",
       "exact": false,
-      "size_mb": 160.03,
-      "updated": "2026-12-29"
+      "size_mb": 160.24,
+      "updated": "2026-12-30"
     },
     "morphe-youtube-music": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-rb5c780db353b37a6-v9.51.51.apk",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/youtube-music-arm64-v8a-morphe-r95802febc83ceea9-v9.51.51.apk",
       "source": "rpeters1430",
       "version": "9.51.51",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 90.93,
-      "updated": "2026-12-29"
+      "size_mb": 91.18,
+      "updated": "2026-12-30"
     }
   }
 }
