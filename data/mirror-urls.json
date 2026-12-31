@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:36:16.973Z",
+  "generated_at": "2026-12-31T16:56:21.042Z",
   "note": "Pemetaan mirror unduhan (GitLab sumber mati Nov 2026). Digabung saat build; jangan edit manual, jalankan ulang script ini.",
   "mirrors": {
     "morphe-aiocal": {
@@ -282,13 +282,13 @@
       "updated": "2026-11-16"
     },
     "morphe-instagram": {
-      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/instagram-arm64-v8a-morphe-patches-v460.0.0.45.74.apk",
-      "source": "toidicakhia",
-      "version": "460.0.0.45.74",
+      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/instagram-arm64-v8a-piko-rcec793d682b92626-v458.0.0.58.163.apk",
+      "source": "rpeters1430",
+      "version": "458.0.0.58.163",
       "arch": "arm64-v8a",
       "exact": false,
-      "size_mb": 213.69,
-      "updated": "2026-12-30"
+      "size_mb": 302.12,
+      "updated": "2026-12-21"
     },
     "morphe-kakaotalk": {
       "url": "https://github.com/Purple-Drain/Morphe-AutoBuilds/releases/download/latest/kakaotalk-universal-revanced-patches-v26.10.2.apk",
@@ -588,12 +588,12 @@
       "updated": "2026-12-28"
     },
     "morphe-proton-mail": {
-      "url": "https://github.com/rpeters1430/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-hxreborn-ra89cdf9259016963-v7.12.14.apk",
-      "source": "rpeters1430",
-      "version": "7.12.14",
+      "url": "https://github.com/toidicakhia/Morphe-AutoBuilds/releases/download/latest/proton-mail-universal-morphe-patches-v7.12.16.apk",
+      "source": "toidicakhia",
+      "version": "7.12.16",
       "arch": "universal",
       "exact": false,
-      "size_mb": 106.29,
+      "size_mb": 106.36,
       "updated": "2026-12-31"
     },
     "morphe-proton-vpn": {
